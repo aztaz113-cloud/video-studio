@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+scenedetect[opencv-headless]
+pytesseract
+pillow
+python-dotenv
+pytest
+httpx
